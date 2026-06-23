@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Neon Glow Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-36,0a36,36 0,1 1,72 0a36,36 0,1 1,-72 0"
+        android:strokeWidth="3"
+        android:strokeColor="#FF3F8CFF" />
+
+    <!-- Crosshair Aim Lines -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,12 L54,24 M54,84 L54,96 M12,54 L24,54 M84,54 L96,54"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFF4949" />
+
+    <!-- Core Glowing Sphere bubble -->
+    <path
+        android:fillColor="#FF4CFFFF"
+        android:pathData="M54,54m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0" />
+
+    <!-- Inner Bright Bubble reflection highlight -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,46m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+</vector>

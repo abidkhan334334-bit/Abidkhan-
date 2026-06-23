@@ -1,0 +1,6 @@
+{
+  "name": "Bubble Shooter",
+  "description": "Pop balloons, shoot balls, and match colors in this classic and addictive retro arcade bubble shooter game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
